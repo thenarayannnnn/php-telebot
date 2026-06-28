@@ -1,0 +1,13 @@
+{
+  "tasks": [],
+  "withdrawal_requests": [],
+  "required_channels": [],
+  "settings": {
+    "min_withdrawal": 10,
+    "referral_reward": 2,
+    "default_welcome_bonus": 5,
+    "referral_milestone_count": 5,
+    "referral_milestone_reward": 10,
+    "bot_username": "Tasktoearnmoneybot"
+  }
+}
